@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AlgorithmPerformanceAnalyzer.vcxproj" Id="6ff2a1b4-30be-466b-b2a6-e7096211c7aa" />
+</Solution>
